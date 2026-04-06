@@ -1,0 +1,52 @@
+.impactSection {
+  background: linear-gradient(180deg, var(--color-bg) 0%, rgba(34, 211, 238, 0.03) 50%, var(--color-bg) 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.02);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.impactContext {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  font-style: italic;
+}
+
+.statsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 2rem;
+}
+
+.statBox {
+  text-align: center;
+  flex: 1;
+  min-width: 150px;
+}
+
+.value {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 20px rgba(34, 211, 238, 0.3);
+}
+
+.label {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 768px) {
+  .value {
+    font-size: 2.5rem;
+  }
+}
